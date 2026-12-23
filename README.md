@@ -8,7 +8,7 @@ Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongl
 
 | Phần | Đã kiểm tra | Chưa kiểm tra |
 | --- | --- | --- |
-| Firmware Bluetooth | Nạp vào chuột thật; ghép đôi được với Windows | Hai khe Bluetooth và màu đèn của bản mới nhất; dùng lâu dài, thời lượng pin |
+| Firmware Bluetooth | Nạp vào chuột thật; ghép đôi được với Windows | Hai khe Bluetooth, màu đèn và ghép lại khe cũ của bản mới nhất; dùng lâu dài, thời lượng pin |
 | Nạp qua USB trên trang | Chuột thật trên Windows: về firmware gốc, rồi từ firmware gốc nạp lại bản Bluetooth | macOS, Linux |
 | Cài đặt qua cáp | Chuột thật: đọc hết, đổi DPI và lưu | Từng chức năng của nút và cảm biến |
 | Nạp qua Bluetooth | Chuột thật: gửi bản mới bằng công cụ riêng, chuột tự cài và kết nối lại | Nút nạp trên trang |
