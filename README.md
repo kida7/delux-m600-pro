@@ -22,6 +22,10 @@ Chuột hoặc dongle còn firmware gốc trên Windows cần chạy một lần
 
 Chuột đã ghép đôi Bluetooth từ trước bản 26: sau khi nạp, hãy xóa chuột trong cài đặt Bluetooth của Windows rồi ghép lại một lần. Windows nhớ khai báo cũ nên trang chưa thấy phần cài đặt cho tới khi ghép lại.
 
+## Tần số quét
+
+Dongle và chuột kết nối ở USB full-speed, chu kỳ hỏi 1 ms, nên máy tính nhận tối đa 1000 lần/giây dù chọn 2K, 4K hay 8K.
+
 ## Rủi ro
 
 - Nạp firmware có thể làm hỏng chuột và làm mất bảo hành. Bạn tự chịu rủi ro.
