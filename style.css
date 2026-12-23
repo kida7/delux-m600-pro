@@ -24,3 +24,6 @@ progress{width:100%;height:10px;accent-color:var(--accent)}
 #savebar{position:fixed;inset:auto 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 20px;background:var(--card);border-top:2px solid var(--changed)}#savebar span{flex:1}
 @media(max-width:560px){header,nav,main{padding-left:12px;padding-right:12px}.card{padding:14px}.stage{grid-template-columns:auto 14px 1fr}.stage input[type=range]{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+ol.macro{margin:0;padding:0;list-style:none;max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px}.macro li{display:grid;grid-template-columns:minmax(0,1fr) 48px 84px 20px 38px;gap:8px;align-items:center;padding:4px 6px 4px 12px;border-bottom:1px solid var(--line)}.macro li:last-child{border:0}.macro small{color:var(--dim)}.macro input{width:84px}.macro button{padding:0}
+#rec{min-height:96px;display:grid;place-content:center;text-align:center;padding:12px;border:2px dashed var(--accent);border-radius:8px;background:var(--soft);user-select:none}

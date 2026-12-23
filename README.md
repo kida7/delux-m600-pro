@@ -8,19 +8,25 @@ Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongl
 
 | Phần | Đã kiểm tra | Chưa kiểm tra |
 | --- | --- | --- |
-| Firmware Bluetooth | Nạp vào chuột thật; ghép đôi được với Windows | Hai khe Bluetooth, màu đèn và ghép lại khe cũ của bản mới nhất; dùng lâu dài, thời lượng pin |
+| Firmware Bluetooth | Bản 27 trên chuột thật; ghép đôi được với Windows | Bản 28 (thêm đọc macro qua cáp và Bluetooth) mới chạy mô phỏng; hai khe Bluetooth, màu đèn và ghép lại khe cũ của bản mới nhất; dùng lâu dài, thời lượng pin |
 | Nạp qua USB trên trang | Chuột thật trên Windows: về firmware gốc, rồi từ firmware gốc nạp lại bản Bluetooth | macOS, Linux |
 | Cài đặt qua cáp | Chuột thật: đọc hết, đổi DPI và lưu | Từng chức năng của nút và cảm biến |
 | Nạp qua Bluetooth | Chuột thật: gửi bản mới bằng công cụ riêng, chuột tự cài và kết nối lại | Nút nạp trên trang |
 | Cài đặt qua Bluetooth | Mô phỏng | Chuột thật |
 | Nạp dongle 2.4G | Dongle thật: nạp bằng công cụ riêng, đọc lại khớp; Windows thấy đủ phần cài đặt | Nút nạp trên trang |
-| Cài đặt qua dongle | Chuột và dongle thật: đọc và ghi bằng công cụ riêng, cùng cách với trang | Lưu từ trang trong trình duyệt |
+| Cài đặt qua dongle | Chuột và dongle thật: đọc và ghi bằng công cụ riêng, cùng cách với trang | Lưu DPI, nút và cảm biến từ trang trong trình duyệt |
+| Macro qua dongle | Chuột và dongle thật (dongle bản 25): đọc, sửa, lưu, đọc lại ngay trên trang | Bấm nút để chạy macro vừa lưu |
+| Macro qua cáp, Bluetooth | Mô phỏng (cần chuột bản 28) | Chuột thật |
 
 Muốn chỉnh cài đặt qua dongle 2.4G thì nạp dongle một lần (mục Firmware, chọn Dongle 2.4G). Dongle và chuột có firmware riêng; trang tự nhận diện và không cho nạp nhầm.
 
 Chuột hoặc dongle còn firmware gốc trên Windows cần chạy một lần công cụ nhỏ tải từ trang, vì firmware gốc khai báo lệnh theo kiểu Windows không cho trình duyệt thấy. Từ lần sau thì không cần nữa.
 
 Chuột đã ghép đôi Bluetooth từ trước bản 26: sau khi nạp, hãy xóa chuột trong cài đặt Bluetooth của Windows rồi ghép lại một lần. Windows nhớ khai báo cũ nên trang chưa thấy phần cài đặt cho tới khi ghép lại.
+
+## Macro
+
+Mục Macro ghi lại phím và nút chuột bạn bấm, hoặc thêm từng thao tác bằng tay, tối đa 50 thao tác cho mỗi nút (trừ chuột trái). Macro nằm trong chuột nên chạy được trên máy khác. Dùng qua dongle cần dongle bản 25; dùng qua cáp hoặc Bluetooth cần chuột bản 28.
 
 ## Tần số quét
 
