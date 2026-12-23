@@ -1,4 +1,4 @@
-# Delux M600 Pro – thêm Bluetooth và trang cài đặt
+# Delux M600 Pro và M900 Pro – thêm Bluetooth và trang cài đặt
 
 Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongle `1D57:FA60`, chip BK3633, cảm biến PAW3395).
 
@@ -17,6 +17,24 @@ Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongl
 | Cài đặt qua dongle | Chuột và dongle thật: đọc và ghi bằng công cụ riêng, cùng cách với trang | Lưu DPI, nút và cảm biến từ trang trong trình duyệt |
 | Macro qua dongle | Chuột và dongle thật (dongle bản 25): đọc, sửa, lưu, đọc lại ngay trên trang | Bấm nút để chạy macro vừa lưu |
 | Macro qua cáp, Bluetooth | Mô phỏng (cần chuột bản 28) | Chuột thật |
+
+## M900 Pro 8K (thử nghiệm)
+
+**Chưa chạy trên chuột thật.** Bản này làm từ firmware trong bộ cập nhật của hãng, mới kiểm tra bằng mô phỏng.
+
+Cắm cáp, gạt chuột sang OFF rồi xem mã USB (Device Manager → Hardware Ids) để biết loại:
+
+| Mã USB khi cắm cáp | Firmware gốc nhận được | Trang này |
+| --- | --- | --- |
+| `1D57:FA26` | 11.08 | Nạp được |
+| `1D57:2250` | 11.01, 11.02 | Nạp được |
+| `1D57:FA73`, `1D57:FA24` | chưa có | Chỉ lưu bản sao firmware, không ghi gì |
+
+- Firmware gốc khác số trên thì trang không ghi. Với `FA26` và `2250`, có thể chạy bộ cập nhật của hãng để lên đúng số đó trước.
+- M900 Pro không có nút PR. Giữ riêng nút DPI hơn 1 giây: 2.4G → Bluetooth 1 → Bluetooth 2 → 2.4G. Thao tác này thay cho việc ghép lại dongle của firmware gốc.
+- Chỉ nạp qua cáp USB. Dongle 8K (`1D57:FA65`) chưa dùng được với trang này.
+
+## Dongle và công cụ Windows
 
 Muốn chỉnh cài đặt qua dongle 2.4G thì nạp dongle một lần (mục Firmware, chọn Dongle 2.4G). Dongle và chuột có firmware riêng; trang tự nhận diện và không cho nạp nhầm.
 
