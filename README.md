@@ -13,9 +13,12 @@ Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongl
 | Cài đặt qua cáp | Chuột thật: đọc hết, đổi DPI và lưu | Từng chức năng của nút và cảm biến |
 | Nạp qua Bluetooth | Chuột thật: gửi bản mới bằng công cụ riêng, chuột tự cài và kết nối lại | Nút nạp trên trang |
 | Cài đặt qua Bluetooth | Mô phỏng | Chuột thật |
-| Cài đặt qua dongle | | Chưa dùng được từ trình duyệt |
+| Nạp dongle 2.4G | Dongle thật: nạp bằng công cụ riêng, đọc lại khớp; Windows thấy đủ phần cài đặt | Nút nạp trên trang |
+| Cài đặt qua dongle | Mô phỏng | Chuột thật |
 
-Chuột còn firmware gốc trên Windows cần chạy một lần công cụ nhỏ tải từ trang, vì firmware gốc khai báo lệnh theo kiểu Windows không cho trình duyệt thấy. Từ lần sau thì không cần nữa.
+Muốn chỉnh cài đặt qua dongle 2.4G thì nạp dongle một lần (mục Firmware, chọn Dongle 2.4G). Dongle và chuột có firmware riêng; trang tự nhận diện và không cho nạp nhầm.
+
+Chuột hoặc dongle còn firmware gốc trên Windows cần chạy một lần công cụ nhỏ tải từ trang, vì firmware gốc khai báo lệnh theo kiểu Windows không cho trình duyệt thấy. Từ lần sau thì không cần nữa.
 
 Chuột đã ghép đôi Bluetooth từ trước bản 26: sau khi nạp, hãy xóa chuột trong cài đặt Bluetooth của Windows rồi ghép lại một lần. Windows nhớ khai báo cũ nên trang chưa thấy phần cài đặt cho tới khi ghép lại.
 
