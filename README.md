@@ -64,3 +64,7 @@ Dongle và chuột kết nối ở USB full-speed, chu kỳ hỏi 1 ms, nên má
 - Đèn nháy khi chờ ghép. Sau 2 phút không ai kết nối, chuột về 2.4G.
 
 Repo này chỉ chứa trang đã đóng gói. File firmware phần lớn là của Delux, đã được sửa; dự án không liên quan tới Delux.
+
+## Ảnh và font
+
+Ảnh chuột là ảnh sản phẩm của Delux (lấy qua EloShapes, HiTech.mn và deluxworld.com), bản quyền thuộc chủ sở hữu, chỉ dùng để nhận ra đúng model. Font Be Vietnam Pro và Saira dùng giấy phép SIL OFL, kèm trong `font/`.
