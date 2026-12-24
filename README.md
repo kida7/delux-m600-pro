@@ -1,4 +1,4 @@
-# Delux M600 Pro và M900 Pro – thêm Bluetooth và trang cài đặt
+# Delux M600 Pro, M900, M900 Pro, M800 mini Pro – thêm Bluetooth và trang cài đặt
 
 Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongle `1D57:FA60`, chip BK3633, cảm biến PAW3395).
 
@@ -18,21 +18,28 @@ Dự án không chính thức cho chuột Delux M600 Pro (USB `1D57:FA72`, dongl
 | Macro qua dongle | Chuột và dongle thật (dongle bản 25): đọc, sửa, lưu, đọc lại ngay trên trang | Bấm nút để chạy macro vừa lưu |
 | Macro qua cáp, Bluetooth | Mô phỏng (cần chuột bản 28) | Chuột thật |
 
-## M900 Pro 8K (thử nghiệm)
+## Các chuột Delux khác chỉ có dongle (thử nghiệm)
 
-**Chưa chạy trên chuột thật.** Bản này làm từ firmware trong bộ cập nhật của hãng, mới kiểm tra bằng mô phỏng.
+**Chưa chạy trên chuột thật.** Các bản này làm từ firmware trong bộ cập nhật của hãng, mới kiểm tra bằng mô phỏng.
 
-Cắm cáp, gạt chuột sang OFF rồi xem mã USB (Device Manager → Hardware Ids) để biết loại:
+Cắm cáp, gạt chuột sang OFF (nếu có) rồi xem mã USB (Device Manager → Hardware Ids) để biết loại:
 
-| Mã USB khi cắm cáp | Firmware gốc nhận được | Trang này |
-| --- | --- | --- |
-| `1D57:FA26` | 11.08 | Nạp được |
-| `1D57:2250` | 11.01, 11.02 | Nạp được |
-| `1D57:FA73`, `1D57:FA24` | chưa có | Chỉ lưu bản sao firmware, không ghi gì |
+| Chuột | Mã USB khi cắm cáp | Firmware gốc nhận được | Trang này |
+| --- | --- | --- | --- |
+| M900 Pro 8K | `1D57:FA26` | 11.08 | Nạp được |
+| M900 Pro 8K | `1D57:2250` | 11.01, 11.02 | Nạp được |
+| M900 / M900 mini (loại chỉ có dongle) | `1D57:FA24` | 11.03, 11.05 | Nạp được |
+| M800 mini Pro | `1D57:FA29` | 11.12 | Nạp được |
+| M900 Pro 8K | `1D57:FA73` | chưa có | Chỉ lưu bản sao firmware, không ghi gì |
 
-- Firmware gốc khác số trên thì trang không ghi. Với `FA26` và `2250`, có thể chạy bộ cập nhật của hãng để lên đúng số đó trước.
-- M900 Pro không có nút PR. Giữ riêng nút DPI hơn 1 giây: 2.4G → Bluetooth 1 → Bluetooth 2 → 2.4G. Thao tác này thay cho việc ghép lại dongle của firmware gốc.
+- Firmware gốc khác số trên thì trang không ghi. Có thể chạy bộ cập nhật của hãng để lên đúng số đó trước.
+- Giữ riêng nút DPI hơn 1 giây: 2.4G → Bluetooth 1 → Bluetooth 2 → 2.4G. Thao tác này thay cho việc ghép lại dongle của firmware gốc.
 - Chỉ nạp qua cáp USB. Dongle 8K (`1D57:FA65`) chưa dùng được với trang này.
+- Trước khi nạp, trang tự lưu một bản sao firmware gốc. Giữ file này để quay về.
+
+Không cần trang này: M800 mini, M800 mini Pro bản siêu nhẹ, M618 mini và M800 Ultra đã có Bluetooth sẵn.
+
+Chưa làm được: M600, M600 Pro 1K (`1D57:FA71`), M600 3325, M800 Pro, M500 Pro, M300 Pro, M700 Pro. Chưa tìm thấy firmware nào của các con này để sửa, và có loại dùng chip khác. Kiểm tra hộp chuột trước: một số bản đã có Bluetooth sẵn.
 
 ## Dongle và công cụ Windows
 

@@ -42,7 +42,7 @@ nav [aria-current]{color:var(--ink);font-weight:600}nav [aria-current]::after{co
 .facts dt{font-size:13px;color:var(--sdim)}.facts dd{margin:0;font:600 25px/1.2 var(--num);white-space:nowrap}
 .inks{display:flex;gap:6px}.inks button{width:34px;height:34px;min-height:0;padding:0;border-radius:50%;border:2px solid var(--sdim);background:var(--c)}.inks [aria-pressed=true]{box-shadow:0 0 0 2px var(--lo),0 0 0 4px var(--ink)}
 .under{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:var(--sdim)}
-.duo figure{position:absolute;margin:0;top:9%}.duo figure:first-child{left:9%}.duo figure:last-child{right:9%}.duo img{display:block;width:100%;filter:drop-shadow(0 20px 14px #0005)}.duo figcaption{margin-top:14px;text-align:center;font:600 18px/1 var(--num)}
+.duo{display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(2,1fr);gap:10px 0}.duo figure{margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center}.duo img{display:block;height:100%;min-height:0;filter:drop-shadow(0 20px 14px #0005)}.duo figcaption{margin-top:8px;text-align:center;font:600 16px/1 var(--num)}
 @keyframes land{from{opacity:0;transform:translateY(46px) scale(1.05)}}@keyframes show{from{opacity:0}}
 .fresh .shot{animation:land .6s cubic-bezier(.2,.8,.2,1)}.fresh :is(.tag,.hot,line,.facts){animation:show .35s .45s backwards}
 
